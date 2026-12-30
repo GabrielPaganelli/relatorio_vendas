@@ -1,0 +1,24 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+#Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Notebook / editor leftlovers
+.ipynb_checkpoints/
+.vscode/
+
+#Generated reports (PNG and CSV)
+output/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
