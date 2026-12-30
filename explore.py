@@ -38,14 +38,4 @@ print(metrics)
 chart = SalesChart(config, month, values, metrics)
 fig = chart.draw()
 plt.show()
-
-#%% Test
-import urllib.request
-
-url = f"https://docs.google.com/spreadsheets/d/{config.sheet_id}/gviz/tq?tqx=out:csv&sheet=CONFIG"
-req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-with urllib.request.urlopen(req, timeout=15) as response:
-    print(response.status)
-    print(response.read().decode('utf-8'))
-
 # %%

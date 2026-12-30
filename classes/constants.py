@@ -1,4 +1,4 @@
-MONTH = {
+MONTHS = {
     1 : 'Janeiro',
     2 : 'Fevereiro',
     3 : 'Março',
@@ -22,12 +22,16 @@ GOAL_COLOR = 'purple'
 PROJECTION_COLOR = 'blue'
 WEEK_COLORS = ['#f0f0f0', '#dce8f5']
 
-AVERAGE_LINES = [
-    ('daily_goal', 'purple', 'dailly_goal_avg'),
-    ('elapsed_days_average', 'cyan', 'elapsed_days_avg'),
-]
+AVERAGE_LINES = {
+    'daily_goal' : {'color':'purple', 'label' : 'dailly_goal_avg'},
+    'elapsed_days_average' : {'color' : 'cyan', 'label' : 'elapsed_days_avg'},
+    'needed_per_day' : {'color' : 'blue', 'label' : 'needed_per_day_avg'},
+}
 
 LABELS = {
     'daily_sales': 'Vendas Diárias',
     'total_box': 'Total vendido : R$ {value:,.0f}',
-    'x_axis': 'Dia do mês',}
+    'x_axis': 'Dia do mês',
+    'needed_per_day_avg': 'Média necessária por dia',
+    'elapsed_days_avg': 'Média dos dias passados',
+    }
